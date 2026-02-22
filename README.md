@@ -2,9 +2,13 @@
 
 Windows .NET app that monitors microphone activity and blinks a blink(1) mk3 while input is active.
 
+> **What is blink(1) mk3?**
+> The blink(1) mk3 is a tiny USB RGB status light (with a built-in button) that software can control for visual notifications.
+> Product page: https://blink1.thingm.com/
+
 ## Features
 - Microphone activity detection via Windows Core Audio (`NAudio`).
-- Direct blink(1) HID control (`HidSharp`, VID/PID `0x27B8:0x01ED`).
+- Direct blink(1) HID control (`HidSharp`, VID/PID `0x27B8:0x01ED`) via blink(1) mk3: https://blink1.thingm.com/.
 - Tray mode with:
   - pause/resume monitoring
   - live threshold slider
